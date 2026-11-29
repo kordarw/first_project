@@ -1,0 +1,357 @@
+body {
+  margin: 0;
+  background-color: #212121;
+  color: #ffffff;
+}
+
+
+
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 40px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 18px;
+  letter-spacing: 1px;
+  margin-left: 40px;
+}
+
+.menu .logo {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.menu .logo img {
+  width: 28px;
+  height: 28px;
+}
+
+
+
+
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url('../img/bg-image-1.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+
+.hero h2 {
+  font-size: 64px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.hero h3 {
+  font-size: 25px;
+  font-weight: 400;
+  margin-top: 24px;
+}
+
+
+
+
+
+.socials {
+  display: flex;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.socials a {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #0d0d0d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+
+
+
+
+
+.about {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  padding: 100px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.text-about h1 {
+  font-size: 36px;
+  font-weight: 600;
+}
+
+.text-about h2 {
+  color: #4C70EF;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.text-about h3 {
+  font-size: 18px;
+  font-weight: 400;
+  margin: 24px 0 0;
+  color: #B0ADAD; 
+}
+
+.text-about {
+  flex: 1;
+  margin-left: 60px;
+   max-width: 470px;
+  text-align: left;
+}
+
+
+
+
+
+
+.what {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.what-text h2 {
+  color: #4C70EF;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.what-text h1 {
+  font-size: 36px;
+  font-weight: 600;
+  margin: 8px 0 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.what-cards {
+  display: flex;
+  gap: 20px;
+  max-width: 920px;
+  margin: 50px auto 0;
+  text-align: left;
+}
+
+.card {
+  box-sizing: border-box;
+  flex: 0 0 calc((100% - 20px) / 2);
+  padding: 40px 32px;
+  background-color: #292C36;
+  border-radius: 12px;
+  color: #B0ADAD;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.card-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  background-color: #38405A;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-icon img {
+  width: 32px;
+  height: 32px;
+  display: block;
+}
+
+.card-text {
+  flex: 1;
+}
+
+.card h3 {
+  font-size: 24px;
+  margin: 0;
+  color: #ffffff;
+}
+
+.card p {
+  font-size: 18px;
+  color: #9A9A9A;
+  line-height: 1.6;
+  margin: 0;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  max-width: 350px;
+}
+
+
+
+
+
+
+.port {
+  text-align: center;
+  margin: 110px 0 0; 
+}
+
+.port-text h2 {
+  color: #4C70EF;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.port-text h1 {
+  font-size: 36px;
+  font-weight: 600;
+  margin: 8px 0 0; 
+}
+
+
+
+.ports {
+  padding: 40px 40px 0; 
+  text-align: center;
+}
+
+.port-cards {
+  display: flex;
+  gap: 24px;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.port-card {
+  flex: 0 0 calc((100% - 48px) / 3);
+  background-color: #292C36;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: left;
+}
+
+.port-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+.port-info {
+  padding: 20px 24px;
+}
+
+.port-info h3 {
+  margin: 0 0 16px;
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.port-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #4C70EF;
+  color: #ffffff;
+  font-size: 14px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.port-btn:hover {
+  background-color: #3a5dd6;
+}
+
+
+
+
+
+
+.mind {
+  padding: 40px 40px 0;
+  text-align: center;
+}
+
+.mind-cards {
+  max-width: 1000px;
+  margin: 60px auto;
+}
+
+.mind-card {
+  background-color: #292C36;
+  border-radius: 12px;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.mind-card h3 {
+  font-size: 32px;
+  margin: 0;
+}
+
+
+
+
+
+
+.copy {
+  text-align: center;
+  padding: 30px 0;
+  background-color: #292C36;
+  margin: 110px 0 0;
+}
+
+.copy h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+
+.copy h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0px;
+}

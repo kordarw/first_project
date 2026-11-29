@@ -1,0 +1,216 @@
+@media (max-width: 1024px) {
+  .about {
+    padding: 80px 30px;
+  }
+
+  .about img {
+    max-width: 45%;
+    height: auto;
+  }
+
+  .text-about {
+    margin-left: 40px;
+  }
+
+  .what-cards {
+    padding: 0 30px;
+  }
+
+  .ports {
+    padding: 40px 30px 0;
+  }
+
+  .port-cards {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .port-card {
+    flex: 0 0 calc((100% - 24px) / 2);
+  }
+
+  .mind {
+    padding: 40px 30px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu {
+    padding: 20px 24px;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .menu a {
+    margin-left: 20px;
+    font-size: 16px;
+  }
+
+  .menu .links a:first-child {
+    margin-left: 0;
+  }
+
+  .hero {
+    padding: 120px 20px 60px;
+  }
+
+  .hero h2 {
+    font-size: 46px;
+  }
+
+  .hero h3 {
+    font-size: 20px;
+  }
+
+  .about {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 24px;
+    gap: 32px;
+  }
+
+  .about img {
+    max-width: 80%;
+  }
+
+  .text-about {
+    margin-left: 0;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .what-cards {
+    flex-direction: column;
+    padding: 0 24px;
+  }
+
+  .card {
+    flex: 1 1 100%;
+  }
+
+  .card p {
+    max-width: 100%;
+  }
+
+  .ports {
+    padding: 30px 24px 0;
+  }
+
+  .port-cards {
+    gap: 16px;
+  }
+
+  .port-card {
+    flex: 0 0 calc((100% - 16px) / 2);
+  }
+
+  .mind {
+    padding: 30px 24px 0;
+  }
+
+  .mind-card {
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .mind-card h3 {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 576px) {
+  .menu .links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 20px;
+  }
+
+  .menu a {
+    margin-left: 0;
+    font-size: 14px;
+  }
+
+  .hero h2 {
+    font-size: 34px;
+  }
+
+  .hero h3 {
+    font-size: 18px;
+    margin-top: 16px;
+  }
+
+  .socials {
+    margin-top: 28px;
+  }
+
+  .text-about h1,
+  .what-text h1,
+  .port-text h1 {
+    font-size: 28px;
+  }
+
+  .text-about h2,
+  .what-text h2,
+  .port-text h2 {
+    font-size: 18px;
+  }
+
+  .text-about h3 {
+    font-size: 16px;
+  }
+
+  .about img {
+    max-width: 100%;
+  }
+
+  .card {
+    padding: 28px 20px;
+  }
+
+  .card h3 {
+    font-size: 20px;
+  }
+
+  .card p {
+    font-size: 16px;
+  }
+
+  .port {
+    margin-top: 70px;
+  }
+
+  .port-cards {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .port-card {
+    flex: 1 1 100%;
+  }
+
+  .port-img {
+    height: 200px;
+  }
+
+  .mind-cards {
+    margin: 40px auto;
+  }
+
+  .mind-card h3 {
+    font-size: 22px;
+  }
+
+  .copy {
+    margin-top: 70px;
+    padding: 24px 16px;
+  }
+
+  .copy h1 {
+    font-size: 24px;
+  }
+
+  .copy h3 {
+    font-size: 13px;
+  }
+}
